@@ -1,1 +1,0 @@
-Made Python 3.11 the earliest supported Python version for Plone 6.2, because Plone 6.2.4 and later require it. @sneridagh

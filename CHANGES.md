@@ -9,6 +9,15 @@
 
 <!-- towncrier release notes start -->
 
+## 2.0.3 (2026-12-20)
+
+
+### Bug fixes:
+
+- Fixed the loss of ZCML namespace declarations (`xmlns`, `xmlns:i18n`) in generated files: the `zpretty` formatter now runs with `lxml<6.2`, because lxml 6.2.0 made it drop them. @ericof [#218](https://github.com/plone/cookieplone/issues/218)
+- Fixed the loss of ZCML namespace declarations (`xmlns`, `xmlns:i18n`) in generated files: the `zpretty` formatter now requires `zpretty>=5.0.0`, which keeps them with the current lxml, instead of pinning `lxml<6.2`. @ericof [#220](https://github.com/plone/cookieplone/issues/220)
+- Made Python 3.11 the earliest supported Python version for Plone 6.2, because Plone 6.2.4 and later require it. @sneridagh 
+
 ## 2.0.2 (2026-10-07)
 
 
