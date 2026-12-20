@@ -27,7 +27,7 @@ Paths starting with `cookieplone/` are in the Cookieplone repository, and paths 
 |---|---|---|
 | 6.0 | 3.10, 3.11, 3.12 | `cookieplone/settings.py`: `PLONE_PYTHON` |
 | 6.1 | 3.10, 3.11, 3.12, 3.13 | `cookieplone/settings.py`: `PLONE_PYTHON` |
-| 6.2 | 3.10, 3.11, 3.12, 3.13, 3.14 | `cookieplone/settings.py`: `PLONE_PYTHON` |
+| 6.2 | 3.11, 3.12, 3.13, 3.14 | `cookieplone/settings.py`: `PLONE_PYTHON` |
 
 The `python_versions`, `python_version_earliest`, and `python_version_latest` filters return these Python versions.
 
