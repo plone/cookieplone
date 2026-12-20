@@ -49,15 +49,15 @@ PLONE_PYTHON = {
         "3.10",
         "3.13",
     ),
+    # Plone 6.2.4 and later require Python 3.11 or later.
     "6.2": PythonVersionSupport(
         [
-            "3.10",
             "3.11",
             "3.12",
             "3.13",
             "3.14",
         ],
-        "3.10",
+        "3.11",
         "3.14",
     ),
 }

@@ -57,6 +57,7 @@ def generate_context_file(tmp_path):
         ],
         ["python_version_earliest", "{{'6.0' | python_version_earliest}}", "3.10"],
         ["python_version_earliest", "{{'6.1' | python_version_earliest}}", "3.10"],
+        ["python_version_earliest", "{{'6.2' | python_version_earliest}}", "3.11"],
         ["python_version_latest", "{{'6.0' | python_version_latest}}", "3.12"],
         ["python_version_latest", "{{'6.1' | python_version_latest}}", "3.13"],
         ["as_semver", "{{'6.1' | as_semver}}", "6.1.0"],
